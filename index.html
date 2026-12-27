@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of K M DEDEEP — B.Tech Artificial Intelligence and Machine Learning student at Kuppam Engineering College and aspiring AI/ML Engineer.">
+  <meta name="author" content="K M DEDEEP">
+  <meta name="theme-color" content="#080D1A">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="K M DEDEEP — B.Tech AI &amp; ML Student">
+  <meta property="og:description" content="Aspiring AI/ML Engineer studying B.Tech in Artificial Intelligence and Machine Learning at Kuppam Engineering College.">
+  <meta property="og:type" content="website">
+
+  <title>K M DEDEEP — Portfolio</title>
+
+  <!-- Inline SVG Favicon (no external assets required) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080D1A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%233B82F6' font-family='system-ui,sans-serif' font-size='28' font-weight='700'%3ED%3C/text%3E%3C/svg%3E">
+
+  <!-- Prevent flash of wrong theme before CSS paints -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {
+        // Ignore storage errors in restricted browsing modes
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Accessible skip navigation link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       SECTION 1: NAVIGATION BAR
+       Sticky glass navbar with wordmark, links, theme toggle,
+       and responsive mobile menu.
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="wordmark" href="#home" aria-label="K M DEDEEP — Home">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span class="wordmark-text" data-bind="fullName">K M DEDEEP</span>
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="nav-menu" role="list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-controls">
+          <button
+            class="icon-btn theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            title="Toggle color theme"
+          >
+            <!-- Sun icon (shown in dark mode) -->
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.5"></circle>
+              <line x1="12" y1="2.5" x2="12" y2="5"></line>
+              <line x1="12" y1="19" x2="12" y2="21.5"></line>
+              <line x1="4.93" y1="4.93" x2="6.7" y2="6.7"></line>
+              <line x1="17.3" y1="17.3" x2="19.07" y2="19.07"></line>
+              <line x1="2.5" y1="12" x2="5" y2="12"></line>
+              <line x1="19" y1="12" x2="21.5" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.7" y2="17.3"></line>
+              <line x1="17.3" y1="6.7" x2="19.07" y2="4.93"></line>
+            </svg>
+            <!-- Moon icon (shown in light mode) -->
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+            </svg>
+          </button>
+
+          <button
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         SECTION 2: HERO / HOME
+         Clean Apple-inspired hero with primary intro and factual
+         profile summary card.
+         ========================================================= -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-bind="heroBadge">B.Tech 2nd Year · Class of 2029</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            Hi, I'm <span class="accent-text" data-bind="fullName">K M DEDEEP</span>.
+          </h1>
+
+          <p class="hero-headline" data-bind="heroHeadline">
+            B.Tech Student &middot; Aspiring AI/ML Engineer
+          </p>
+
+          <p class="hero-subtitle" data-bind="heroSummary">
+            Studying Artificial Intelligence and Machine Learning at Kuppam Engineering College.
+            Focused on building strong fundamentals in AI, ML, Python programming, and software development.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              View Projects
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-bind="location">India</span>
+            </span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <a class="meta-item meta-link" href="mailto:kmdedeep21@gmail.com" data-bind-href="emailHref">
+              <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                <polyline points="22 6 12 13 2 6"></polyline>
+              </svg>
+              <span data-bind="email">kmdedeep21@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Factual Profile Overview Card (no fabricated metrics) -->
+        <aside class="hero-card reveal" aria-label="Academic profile summary">
+          <div class="profile-card surface-card">
+            <div class="profile-card-top">
+              <div class="avatar-monogram" aria-hidden="true" data-bind="initials">KD</div>
+              <div>
+                <p class="profile-name" data-bind="fullName">K M DEDEEP</p>
+                <p class="profile-role" data-bind="title">B.Tech Student</p>
+              </div>
+            </div>
+
+            <dl class="profile-facts">
+              <div class="fact-row">
+                <dt>Degree</dt>
+                <dd data-bind="degree">B.Tech</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Branch</dt>
+                <dd data-bind="branch">Artificial Intelligence &amp; Machine Learning</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Institution</dt>
+                <dd data-bind="college">Kuppam Engineering College</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Current Year</dt>
+                <dd data-bind="academicYear">2nd Year</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Expected Graduation</dt>
+                <dd data-bind="graduationYear">2029</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Career Goal</dt>
+                <dd data-bind="careerGoal">Aspiring AI/ML Engineer</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: ABOUT
+         ========================================================= -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">About</p>
+          <h2 class="section-title" id="about-title">Focused on learning what matters.</h2>
+          <p class="section-subtitle">
+            Building a solid engineering foundation through curiosity, consistent practice, and real-world curiosity.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-story surface-card reveal">
+            <h3 class="card-heading">Introduction</h3>
+            <div class="prose" id="about-paragraphs">
+              <p>
+                I'm K M DEDEEP, a B.Tech Artificial Intelligence and Machine Learning student at
+                Kuppam Engineering College. I'm passionate about Artificial Intelligence, Machine Learning,
+                Python programming, and software development.
+              </p>
+              <p>
+                As an aspiring AI/ML Engineer, I'm continuously learning new technologies, strengthening my
+                programming fundamentals, and developing practical skills to build meaningful technology solutions.
+              </p>
+            </div>
+          </article>
+
+          <div class="about-highlights reveal" id="about-highlights" aria-label="Key details">
+            <!-- Populated cleanly from js/data.js (static fallback below) -->
+            <div class="mini-card surface-card">
+              <span class="mini-label">Degree &amp; Branch</span>
+              <p class="mini-value">B.Tech — AI &amp; ML</p>
+            </div>
+            <div class="mini-card surface-card">
+              <span class="mini-label">College</span>
+              <p class="mini-value">Kuppam Engineering College</p>
+            </div>
+            <div class="mini-card surface-card">
+              <span class="mini-label">Academic Status</span>
+              <p class="mini-value">2nd Year &middot; Expected 2029</p>
+            </div>
+            <div class="mini-card surface-card">
+              <span class="mini-label">Location</span>
+              <p class="mini-value">India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: SKILLS
+         Only lists honest areas of focus & learning roadmap.
+         Easy to extend in js/data.js as new skills are mastered.
+         ========================================================= -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Skills &amp; Focus Areas</p>
+          <h2 class="section-title" id="skills-title">Foundations I'm building.</h2>
+          <p class="section-subtitle">
+            An honest snapshot of my current academic focus areas and what I am actively practicing — updated as I grow.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: PROJECTS
+         Clean filterable project grid. Uses clearly marked
+         "Coming Soon" slots so zero fake work is claimed.
+         ========================================================= -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <p class="section-eyebrow">Projects</p>
+            <h2 class="section-title" id="projects-title">Selected work &amp; upcoming builds.</h2>
+            <p class="section-subtitle">
+              This space is ready to showcase practical AI/ML, Python, and software development projects as they are completed.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by category">
+            <!-- Populated from js/data.js -->
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: EDUCATION
+         ========================================================= -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Education</p>
+          <h2 class="section-title" id="education-title">Academic background.</h2>
+          <p class="section-subtitle">
+            Formal education guiding my path toward AI and Machine Learning engineering.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <!-- Populated from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: ACHIEVEMENTS
+         Honest roadmap without fabricated awards or certificates.
+         ========================================================= -->
+    <section class="section section-alt" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Achievements</p>
+          <h2 class="section-title" id="achievements-title">Milestones &amp; growth.</h2>
+          <p class="section-subtitle">
+            Documenting real certifications, competitions, and academic milestones as I earn them.
+          </p>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid">
+          <!-- Populated from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: CONTACT
+         Direct email copy + accessible client-side mailto form.
+         ========================================================= -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Contact</p>
+          <h2 class="section-title" id="contact-title">Let's connect.</h2>
+          <p class="section-subtitle">
+            Interested in learning together, collaborating on student projects, or sharing advice? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info surface-card reveal">
+            <h3 class="card-heading">Direct Contact</h3>
+            <p class="contact-copy">
+              The fastest way to reach me is via email. I'm always glad to connect with fellow students, mentors, and developers.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                    <polyline points="22 6 12 13 2 6"></polyline>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="mini-label">Email</span>
+                  <a class="contact-value link-accent" href="mailto:kmdedeep21@gmail.com" data-bind-href="emailHref" data-bind="email">kmdedeep21@gmail.com</a>
+                </div>
+                <button class="btn-chip" id="copy-email-btn" type="button" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="mini-label">Location</span>
+                  <span class="contact-value" data-bind="location">India</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10L12 5 2 10l10 5 10-5Z"></path>
+                    <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"></path>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="mini-label">Institution</span>
+                  <span class="contact-value" data-bind="college">Kuppam Engineering College</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Optional social links (rendered automatically once URLs are added in js/data.js) -->
+            <div class="social-links" id="social-links" aria-label="Social links"></div>
+          </div>
+
+          <form class="contact-form surface-card reveal" id="contact-form" novalidate>
+            <h3 class="card-heading">Send a Message</h3>
+            <p class="form-note">
+              This static site prepares your message in your email app (no third-party backend needed).
+            </p>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="contact-email">Your Email</label>
+                <input id="contact-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="subject" type="text" placeholder="What would you like to discuss?" required>
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                Compose Email
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="wordmark" href="#home">
+          <span class="wordmark-mark" aria-hidden="true"></span>
+          <span class="wordmark-text" data-bind="fullName">K M DEDEEP</span>
+        </a>
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> <span data-bind="fullName">K M DEDEEP</span>. Built with HTML, CSS &amp; Vanilla JavaScript.
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <a class="footer-link" href="#about">About</a>
+        <a class="footer-link" href="#skills">Skills</a>
+        <a class="footer-link" href="#projects">Projects</a>
+        <a class="footer-link" href="#contact">Contact</a>
+        <a class="icon-btn back-to-top" href="#home" aria-label="Back to top" title="Back to top">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle toast notification for clipboard copy actions -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Data config loads first so js/main.js can render sections cleanly -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
