@@ -30,7 +30,7 @@ Open **`js/data.js`** to update:
 
 Double-click `index.html` to open it directly in any browser — no install or build step required.
 
-## Deploy
+## Deployment
 
 ### GitHub Pages
 1. Push this folder to a GitHub repository.
